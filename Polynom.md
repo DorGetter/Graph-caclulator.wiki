@@ -1,4 +1,4 @@
-Class info: This class represents a Polynom objects that is build from ArraryList data structure of Monom objects.
+Class info: This class represents a Polynom object that is built from the ArrayList data structure of Monom objects.
 Polynom class works as follows:
 
 
@@ -22,23 +22,23 @@ Methods implemented:
 
 •	multiply-Multiplying two Polynoms.
 
-•	equals-Check if two Polynoms are equal- by deviation of Epsilon.
+•	equals-Check if two Polynoms are equal- by a deviation of Epsilon.
 
 •	isZero-Check if Polynom is equal to zero.			
 
-•	root-Calculate the point which the Polynom==zero between x0,x1 with deviation of Epsilon.
+•	root-Calculate the point in which the Polynom==zero between x0,x1 with a deviation of Epsilon.
 
 •	Copy-Crates deep copy of Polynom.
 
-•	Derivativ-Derivative the Polynom.
+•	Derivative-Derivative the Polynom.
 
-•	area-Calculates the area size between the function to positive x axis.
+•	area-Calculates the area size between the function to the positive x-axis.
 
 •	multiply-Multiply Polynom by Monom.
 
 •	Iterator-Returns Iterator from Class Iterator.
 
-•	toString-Returns a String of the Polynom.
+•	toString-returns a String of the Polynom.
 
 
 ________________________________________
